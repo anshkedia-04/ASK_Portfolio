@@ -14,7 +14,7 @@ export const SidebarRail: React.FC = () => {
         </svg>
       </div>
 
-      {/* Middle Vertical Text: "REIMAGINING THE DIGITAL LANDSCAPE" */}
+      {/* Middle Vertical Text: "CODE. CREATE. INNOVATE." */}
       <div className="flex-1 flex items-center justify-center my-8">
         <div className="writing-mode-vertical text-[10px] xl:text-[11px] font-mono tracking-[0.28em] uppercase text-ink/50 whitespace-nowrap">
           {personal.sidebarBadge}
