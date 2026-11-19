@@ -1,0 +1,425 @@
+export interface MetricItem {
+  id: string;
+  value: string;
+  label: string;
+  sublabel?: string;
+}
+
+export interface ProjectItem {
+  id: string;
+  title: string;
+  subtitle: string;
+  category: 'Agentic AI' | 'Computer Vision' | 'Generative AI & RAG' | 'Machine Learning';
+  description: string;
+  longDescription: string;
+  metrics: string;
+  tags: string[];
+  image: string;
+  demoUrl?: string;
+  githubUrl?: string;
+  featured: boolean;
+  deliverables?: string[];
+}
+
+export interface ExperienceItem {
+  id: string;
+  role: string;
+  company: string;
+  period: string;
+  location: string;
+  description: string[];
+  technologies: string[];
+}
+
+export interface EducationItem {
+  id: string;
+  degree: string;
+  institution: string;
+  period: string;
+  location: string;
+  grade?: string;
+  achievements?: string[];
+}
+
+export interface CertificationItem {
+  id: string;
+  title: string;
+  issuer: string;
+  date: string;
+  icon?: string;
+}
+
+export interface SkillCategory {
+  title: string;
+  skills: { name: string; level?: string }[];
+}
+
+export interface ProcessStep {
+  number: string;
+  title: string;
+  description: string;
+  details: string[];
+}
+
+export interface InsightItem {
+  id: string;
+  date: string;
+  title: string;
+  excerpt: string;
+  category: string;
+  readTime: string;
+  link?: string;
+}
+
+export const portfolioData = {
+  // Personal & Header
+  personal: {
+    name: "Ansh Kedia",
+    firstName: "Ansh",
+    lastName: "Kedia",
+    role: "Machine Learning Engineer & Full Stack AI Developer",
+    headlineTagline: "Architecting autonomous agentic systems, RAG pipelines, and high-performance neural vision architectures.",
+    sidebarBadge: "REIMAGINING THE DIGITAL LANDSCAPE",
+    copyrightYear: "© 2025",
+    location: "Vadodara, Gujarat, India (Open to Global Remote)",
+    statusBadge: "Available for AI/ML Roles & High-Impact Deployments",
+    email: "anshkedia.04@gmail.com",
+    phone: "+91 8758838722",
+    github: "https://github.com/anshkedia-04",
+    linkedin: "https://www.linkedin.com/in/ansh-kedia-249843266/",
+    twitter: "https://github.com/anshkedia-04",
+    resumeUrl: "#", // User's resume link
+    avatarImage: "/ansh_cutout.png", // Transparent cutout portrait
+  },
+
+  // Key Metrics on the Hero Section (Replicating the reference: 15+, 2000+, >99%)
+  heroMetrics: [
+    {
+      id: "metric-1",
+      value: "15+",
+      label: "PROJECTS & AGENTS BUILT",
+      sublabel: "End-to-end AI/ML systems and production models"
+    },
+    {
+      id: "metric-2",
+      value: "2000+",
+      label: "ACTIVE STUDENTS SERVED",
+      sublabel: "Adopted CourseRAG platform in under 48 hours"
+    },
+    {
+      id: "metric-3",
+      value: "99%+",
+      label: "FACIAL RECOGNITION ACCURACY",
+      sublabel: "Real-time FaceNet biometric accuracy score"
+    }
+  ] as MetricItem[],
+
+  // About Section Details
+  about: {
+    sectionHeading: "ABOUT ME",
+    title: "Bridging mathematical rigor with production-grade AI infrastructure.",
+    paragraphs: [
+      "I am a Machine Learning Engineer and Full Stack AI Developer specializing in building scalable Agentic AI workflows, high-precision Computer Vision systems, and Retrieval-Augmented Generation (RAG) pipelines.",
+      "From deploying CourseRAG—which autonomously parsed NPTEL coursework for over 2,000 students in 48 hours—to architecting FaceNet attendance engines with sub-second embedding retrieval, I focus on building AI products that solve tangible, real-world problems. Currently advancing through enterprise GenAI architectures and SAP ABAP Cloud at Capgemini, I bridge the gap between foundation models and resilient enterprise backends."
+    ],
+    highlights: [
+      { label: "Core Expertise", value: "Generative AI, Agentic Workflows, RAG & Vector Search" },
+      { label: "Vision & Deep Learning", value: "FaceNet, OpenCV, CNNs, Embedding Caching" },
+      { label: "Academics & CGPA", value: "Parul University B.Tech CSE (8.55 CGPA)" },
+      { label: "Target Roles", value: "Machine Learning Engineer, AI Engineer, Data Scientist" }
+    ]
+  },
+
+  // Featured Projects / Works
+  projects: [
+    {
+      id: "project-1",
+      title: "CourseRAG",
+      subtitle: "NPTEL Course Synthesizer & Autonomous Mock Exam Engine",
+      category: "Generative AI & RAG",
+      description: "Automated RAG intelligence platform that ingests complete NPTEL course PDF curricula, synthesizes structured chapter-by-chapter breakdowns, and dynamically creates exam-pattern mock tests.",
+      longDescription: "CourseRAG was built to resolve cognitive overload for students preparing for NPTEL certifications. By parsing complex technical syllabus PDFs, chunking content semantically, and indexing vector embeddings with FAISS, the system delivers precise summaries and dynamic mock test generation. Within 48 hours of initial deployment, it served over 2,000+ active university students.",
+      metrics: "Scaled to 2,000+ active students in 48 hours with 0 downtime",
+      tags: ["LangChain", "RAG", "FAISS", "Python", "FastAPI", "Streamlit", "LLMs"],
+      image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      demoUrl: "https://github.com/anshkedia-04",
+      githubUrl: "https://github.com/anshkedia-04",
+      featured: true,
+      deliverables: ["Automated PDF Vector Ingestion", "Semantic Topic Chunking", "Exam-Pattern Test Synthesizer", "Instant Feedback Engine"]
+    },
+    {
+      id: "project-2",
+      title: "FaceMask Attendance",
+      subtitle: "Biometric Real-Time Face Recognition Attendance System",
+      category: "Computer Vision",
+      description: "Low-latency facial recognition attendance pipeline leveraging FaceNet embeddings and OpenCV with live webcam feeds, real-time embedding caching, and audit logging.",
+      longDescription: "Developed to replace manual biometric scanners with non-intrusive vision verification. Uses FaceNet deep neural networks to extract 128-d face embeddings and matches against indexed staff/student vectors in real time with over 99% accuracy. Includes startup embedding caching to accelerate frame-to-prediction latency.",
+      metrics: ">99% biometric recognition accuracy with sub-second latency",
+      tags: ["OpenCV", "FaceNet", "PyTorch", "Python", "Streamlit", "Embedding Caching"],
+      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=80",
+      demoUrl: "https://github.com/anshkedia-04",
+      githubUrl: "https://github.com/anshkedia-04",
+      featured: true,
+      deliverables: ["Live Webcam Stream Ingestion", "FaceNet Embedding Extractor", "Embedding Vector Cache", "Automated Attendance Logs"]
+    },
+    {
+      id: "project-3",
+      title: "VoyageAI",
+      subtitle: "Agentic Multi-Step Smart Travel Planner",
+      category: "Agentic AI",
+      description: "Autonomous travel orchestration agent combining OpenAI GPT, LangChain, and Google Maps API to formulate hyper-personalized multi-day itineraries and real-time route plans.",
+      longDescription: "VoyageAI eliminates the hassle of vacation logistics. Users input their preferences, constraints, and budget; the agentic workflow performs semantic searches using FAISS, queries Google Maps for geographic proximity and transit times, and outputs an interactive map-integrated day-by-day itinerary.",
+      metrics: "Synthesizes multi-day personalized itineraries in under 10 seconds",
+      tags: ["LangChain", "OpenAI GPT", "FAISS", "Google Maps API", "Python", "Streamlit"],
+      image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+      demoUrl: "https://github.com/anshkedia-04",
+      githubUrl: "https://github.com/anshkedia-04",
+      featured: true,
+      deliverables: ["Autonomous Multi-Step Agent", "Semantic Travel Retrieval", "Google Maps Geocoding", "Interactive Map Visualization"]
+    },
+    {
+      id: "project-4",
+      title: "Bengaluru Property Valuation Engine",
+      subtitle: "Predictive Real Estate Valuation & Feature Engineering",
+      category: "Machine Learning",
+      description: "End-to-end predictive machine learning model engineered during Celebal Technologies internship to forecast house prices across diverse Bengaluru micro-markets.",
+      longDescription: "Built the foundational ML layer to predict residential property pricing across Bengaluru. Handled extensive data cleaning, dimensionality reduction, and spatial feature engineering (location clustering and price-per-square-foot outlier removal) using Scikit-learn and Pandas.",
+      metrics: "Significantly enhanced prediction R² score via outlier treatment",
+      tags: ["Scikit-learn", "Python", "Pandas", "NumPy", "Matplotlib", "Regression"],
+      image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80",
+      demoUrl: "https://github.com/anshkedia-04",
+      githubUrl: "https://github.com/anshkedia-04",
+      featured: false,
+      deliverables: ["Spatial Feature Engineering", "Outlier Removal Pipeline", "Scikit-Learn Regression Tuning", "Evaluation Analytics"]
+    }
+  ] as ProjectItem[],
+
+  // Professional Experience
+  experiences: [
+    {
+      id: "exp-1",
+      role: "Software Engineer",
+      company: "Capgemini",
+      period: "August 2026 – Current",
+      location: "India",
+      description: [
+        "Engaging in specialized technical upskilling focused on industry-standard Generative AI architectures, including Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) pipelines.",
+        "Researching best practices in prompt engineering, model optimization, and contextual fine-tuning.",
+        "Architecting responsible AI guardrails, toxicity filters, and automated evaluation harnesses to ensure enterprise production readiness."
+      ],
+      technologies: ["Generative AI", "LLMs", "RAG Pipelines", "Prompt Engineering", "AI Guardrails", "Python"]
+    },
+    {
+      id: "exp-2",
+      role: "SAP ABAP S/4HANA Trainee",
+      company: "Capgemini",
+      period: "January 2026 – May 2026",
+      location: "India",
+      description: [
+        "Completed an intensive four-month enterprise training program in SAP ABAP on S/4HANA, focusing on the modern RESTful ABAP Programming Model (RAP).",
+        "Developed deep technical expertise in creating Core Data Services (CDS) views, defining RAP business object behaviors, and writing entity event handlers.",
+        "Designed enterprise-grade output print forms utilizing Smartforms and Adobe Forms for transactional workflows."
+      ],
+      technologies: ["SAP ABAP", "S/4HANA", "RESTful ABAP (RAP)", "CDS Views", "Smartforms", "Adobe Forms"]
+    },
+    {
+      id: "exp-3",
+      role: "Data Science Intern",
+      company: "Celebal Technologies Pvt. Ltd.",
+      period: "May 2025 – July 2025",
+      location: "India / Remote",
+      description: [
+        "Architected end-to-end ML workflows for high-dimensional dataset preprocessing and predictive modeling utilizing Python and Scikit-learn.",
+        "Collaborated in cross-functional Agile teams to analyze feature distributions, mitigate multicollinearity, and enhance model generalization.",
+        "Engineered specialized features and statistical evaluation baselines, directly improving regression and classification benchmarks."
+      ],
+      technologies: ["Python", "Scikit-learn", "Pandas", "NumPy", "Data Preprocessing", "Feature Engineering"]
+    }
+  ] as ExperienceItem[],
+
+  // Education
+  education: [
+    {
+      id: "edu-1",
+      degree: "B.Tech in Computer Science and Engineering",
+      institution: "Parul University",
+      period: "November 2022 – May 2026",
+      location: "Vadodara, Gujarat",
+      grade: "CGPA: 8.55",
+      achievements: [
+        "Academic Excellence with 8.55 CGPA in core CS, Data Structures, and AI specializations",
+        "Lead developer and architect of CourseRAG, serving 2,000+ university peers",
+        "Active member of Technical AI and Software Development Student Chapter"
+      ]
+    },
+    {
+      id: "edu-2",
+      degree: "Higher Secondary Education (12th Grade)",
+      institution: "Green Valley High School",
+      period: "April 2021 – June 2022",
+      location: "Vadodara, Gujarat",
+      grade: "87.00%",
+      achievements: [
+        "Focused in Science, Mathematics, and Computer Science",
+        "Ranked among the top echelon of the graduating batch"
+      ]
+    },
+    {
+      id: "edu-3",
+      degree: "Secondary Education (10th Grade)",
+      institution: "Tree House High School",
+      period: "April 2019 – June 2020",
+      location: "Vadodara, Gujarat",
+      grade: "92.33%",
+      achievements: [
+        "Distinction honors with 92.33% aggregate score"
+      ]
+    }
+  ] as EducationItem[],
+
+  // Industry Certifications
+  certifications: [
+    {
+      id: "cert-1",
+      title: "Agentic AI Certified Foundations Associate",
+      issuer: "Oracle",
+      date: "September 2026"
+    },
+    {
+      id: "cert-2",
+      title: "Agents and Workflows",
+      issuer: "OpenAI",
+      date: "September 2026"
+    },
+    {
+      id: "cert-3",
+      title: "Back-End Developer - ABAP Cloud",
+      issuer: "SAP",
+      date: "May 2026"
+    },
+    {
+      id: "cert-4",
+      title: "Career Essentials in Generative AI",
+      issuer: "Microsoft",
+      date: "December 2025"
+    },
+    {
+      id: "cert-5",
+      title: "Python Essentials",
+      issuer: "Cisco",
+      date: "January 2024"
+    }
+  ] as CertificationItem[],
+
+  // Technical Skills & Arsenal
+  skills: [
+    {
+      title: "AI, Machine Learning & NLP",
+      skills: [
+        { name: "LLMs & Generative AI" },
+        { name: "LangChain & Agents" },
+        { name: "RAG & Vector DBs (FAISS)" },
+        { name: "Hugging Face Transformers" },
+        { name: "PyTorch & TensorFlow" },
+        { name: "Scikit-learn" },
+        { name: "Computer Vision & OpenCV" },
+        { name: "Prompt Engineering & Guardrails" }
+      ]
+    },
+    {
+      title: "Data Analytics & Big Data",
+      skills: [
+        { name: "Pandas & NumPy" },
+        { name: "PySpark & Apache Spark" },
+        { name: "Spark SQL & Databricks" },
+        { name: "ETL & Feature Engineering" },
+        { name: "Tableau & Power BI" },
+        { name: "Matplotlib & Seaborn" },
+        { name: "Data-Driven Reporting" }
+      ]
+    },
+    {
+      title: "Languages & Databases",
+      skills: [
+        { name: "Python (Advanced)" },
+        { name: "Java" },
+        { name: "JavaScript" },
+        { name: "PostgreSQL" },
+        { name: "MySQL" },
+        { name: "MongoDB" },
+        { name: "SAP ABAP" }
+      ]
+    },
+    {
+      title: "Web, Cloud & Engineering",
+      skills: [
+        { name: "FastAPI & Flask" },
+        { name: "React.js & Express.js" },
+        { name: "REST APIs & Kafka" },
+        { name: "Docker & Containerization" },
+        { name: "Git & GitHub CI/CD" },
+        { name: "Azure Fundamentals" },
+        { name: "DSA & System Design" }
+      ]
+    }
+  ] as SkillCategory[],
+
+  // Methodology / Process (Matching the "PROCESS" Nav Link)
+  processSteps: [
+    {
+      number: "01",
+      title: "Problem Framing & Data Curation",
+      description: "Deconstructing core business objectives, identifying statistical boundaries, and engineering robust data ingestion and sanitization pipelines.",
+      details: ["Objective Definition", "Data Cleaning & EDA", "Vector & Feature Strategy"]
+    },
+    {
+      number: "02",
+      title: "Model Architecture & Experimentation",
+      description: "Selecting optimal foundation models, baseline algorithms, and embedding topologies with rapid hyperparameter tuning and ablation testing.",
+      details: ["RAG / Agentic Orchestration", "PyTorch / Scikit-Learn Benchmarks", "Embedding Vector Indexing"]
+    },
+    {
+      number: "03",
+      title: "Guardrails & Integration",
+      description: "Wrapping ML inference engines in high-throughput FastAPI/Express microservices equipped with hallucination filters and schema validation.",
+      details: ["FastAPI Microservice Layer", "Responsible AI Guardrails", "Asynchronous Processing & Caching"]
+    },
+    {
+      number: "04",
+      title: "Telemetry & Production Deployment",
+      description: "Deploying containerized models via Docker, setting up real-time telemetry, and monitoring latency, drift, and accuracy in live production.",
+      details: ["Docker Containerization", "Inference Latency Tuning", "Real-Time Telemetry & Scaling"]
+    }
+  ] as ProcessStep[],
+
+  // Insights & Technical Writing (Matching "INSIGHTS")
+  insights: [
+    {
+      id: "in-1",
+      date: "NOV 2024",
+      title: "Scaling RAG Pipelines to 2,000+ Students with Zero Downtime",
+      excerpt: "Architectural lessons learned from deploying CourseRAG: chunking strategies, vector database caching, and managing LLM token quotas under sudden spikes.",
+      category: "Generative AI Systems",
+      readTime: "6 min read",
+      link: "#"
+    },
+    {
+      id: "in-2",
+      date: "SEP 2024",
+      title: "Sub-Second Biometrics: Embedding Caching in FaceNet Pipelines",
+      excerpt: "How pre-computed 128-dimensional vector caches and cosine distance thresholds reduce face recognition startup time by 80%.",
+      category: "Computer Vision & Edge",
+      readTime: "5 min read",
+      link: "#"
+    },
+    {
+      id: "in-3",
+      date: "JUL 2024",
+      title: "Autonomous Travel Planning with LangChain and Multi-Agent Reasoning",
+      excerpt: "Designing stateful multi-agent workflows capable of spatial constraint solving with Google Maps geocoding and budget balancing.",
+      category: "Agentic AI",
+      readTime: "7 min read",
+      link: "#"
+    }
+  ] as InsightItem[]
+};

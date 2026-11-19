@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --canvas: #F5F5F3;
+    --canvas-card: rgba(255, 255, 255, 0.7);
+    --canvas-border: rgba(0, 0, 0, 0.08);
+    --ink: #111111;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--canvas);
+    color: var(--ink);
+  }
+
+  /* Custom subtle scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #F5F5F3;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #D4D4CE;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #A8A8A0;
+  }
+}
+
+/* Vertical writing utility for the left editorial rail */
+.writing-mode-vertical {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+/* Glassmorphism cards */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(118, 226, 179, 0.6);
+}
+
+/* Soft iridescent mesh glow */
+.aurora-bg {
+  background: radial-gradient(circle at 70% 30%, rgba(201, 182, 253, 0.35) 0%, rgba(118, 226, 179, 0.25) 45%, rgba(114, 220, 240, 0.2) 70%, transparent 85%);
+}
+
+.hero-glow-card {
+  background: linear-gradient(135deg, rgba(239, 234, 255, 0.8) 0%, rgba(216, 247, 236, 0.7) 50%, rgba(217, 248, 253, 0.6) 100%);
+  box-shadow: 0 20px 50px -15px rgba(118, 226, 179, 0.15), 0 0 0 1px rgba(0, 0, 0, 0.04);
+}
