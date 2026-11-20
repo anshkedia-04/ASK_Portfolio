@@ -200,14 +200,13 @@ export const portfolioData = {
       id: "exp-1",
       role: "Software Engineer",
       company: "Capgemini",
-      period: "August 2026 – Current",
+      period: "August 2026 – Present",
       location: "India",
       description: [
-        "Engaging in specialized technical upskilling focused on industry-standard Generative AI architectures, including Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) pipelines.",
-        "Researching best practices in prompt engineering, model optimization, and contextual fine-tuning.",
-        "Architecting responsible AI guardrails, toxicity filters, and automated evaluation harnesses to ensure enterprise production readiness."
+        "Developing internal Generative AI and Retrieval-Augmented Generation (RAG) proof-of-concepts using Python, LangChain, and LLM APIs.",
+        "Designing prompt engineering workflows, vector retrieval pipelines, and responsible AI guardrails to test response accuracy and mitigate hallucinations."
       ],
-      technologies: ["Generative AI", "LLMs", "RAG Pipelines", "Prompt Engineering", "AI Guardrails", "Python"]
+      technologies: ["Python", "LangChain", "LLM APIs", "RAG", "Prompt Engineering", "AI Guardrails", "Vector Retrieval"]
     },
     {
       id: "exp-2",
@@ -216,11 +215,10 @@ export const portfolioData = {
       period: "January 2026 – May 2026",
       location: "India",
       description: [
-        "Completed an intensive four-month enterprise training program in SAP ABAP on S/4HANA, focusing on the modern RESTful ABAP Programming Model (RAP).",
-        "Developed deep technical expertise in creating Core Data Services (CDS) views, defining RAP business object behaviors, and writing entity event handlers.",
-        "Designed enterprise-grade output print forms utilizing Smartforms and Adobe Forms for transactional workflows."
+        "Completed a 4-month enterprise engineering program focused on backend data modelling and the RESTful ABAP Programming Model (RAP) on S/4 HANA.",
+        "Built Core Data Services (CDS) views and implemented backend business logic (RAP behaviors) for structured enterprise data processing."
       ],
-      technologies: ["SAP ABAP", "S/4HANA", "RESTful ABAP (RAP)", "CDS Views", "Smartforms", "Adobe Forms"]
+      technologies: ["SAP ABAP", "S/4 HANA", "RESTful ABAP (RAP)", "CDS Views", "Backend Data Modelling", "RAP Behaviors"]
     },
     {
       id: "exp-3",
@@ -229,11 +227,12 @@ export const portfolioData = {
       period: "May 2025 – July 2025",
       location: "India / Remote",
       description: [
-        "Architected end-to-end ML workflows for high-dimensional dataset preprocessing and predictive modeling utilizing Python and Scikit-learn.",
-        "Collaborated in cross-functional Agile teams to analyze feature distributions, mitigate multicollinearity, and enhance model generalization.",
-        "Engineered specialized features and statistical evaluation baselines, directly improving regression and classification benchmarks."
+        "Built an end-to-end machine learning pipeline for a client to predict Bangalore house prices in real time using Python and Scikit-learn.",
+        "Performed data cleaning and feature engineering on raw real estate datasets – handling missing values, outlier removal (price per sq. ft.) and categorical encoding for Bangalore localities.",
+        "Trained, evaluated and hyperparameter-tuned regression models to reduce prediction error.",
+        "Integrated the final model into a real-time inference workflow using Flask to serve instant price predictions from user inputs."
       ],
-      technologies: ["Python", "Scikit-learn", "Pandas", "NumPy", "Data Preprocessing", "Feature Engineering"]
+      technologies: ["Python", "Scikit-learn", "Flask", "Feature Engineering", "Regression", "Hyperparameter Tuning", "Data Preprocessing"]
     }
   ] as ExperienceItem[],
 
@@ -314,52 +313,71 @@ export const portfolioData = {
   // Technical Skills & Arsenal
   skills: [
     {
-      title: "AI, Machine Learning & NLP",
-      skills: [
-        { name: "LLMs & Generative AI" },
-        { name: "LangChain & Agents" },
-        { name: "RAG & Vector DBs (FAISS)" },
-        { name: "Hugging Face Transformers" },
-        { name: "PyTorch & TensorFlow" },
-        { name: "Scikit-learn" },
-        { name: "Computer Vision & OpenCV" },
-        { name: "Prompt Engineering & Guardrails" }
-      ]
-    },
-    {
-      title: "Data Analytics & Big Data",
-      skills: [
-        { name: "Pandas & NumPy" },
-        { name: "PySpark & Apache Spark" },
-        { name: "Spark SQL & Databricks" },
-        { name: "ETL & Feature Engineering" },
-        { name: "Tableau & Power BI" },
-        { name: "Matplotlib & Seaborn" },
-        { name: "Data-Driven Reporting" }
-      ]
-    },
-    {
       title: "Languages & Databases",
       skills: [
-        { name: "Python (Advanced)" },
+        { name: "Python" },
         { name: "Java" },
-        { name: "JavaScript" },
-        { name: "PostgreSQL" },
         { name: "MySQL" },
-        { name: "MongoDB" },
-        { name: "SAP ABAP" }
+        { name: "PostgreSQL" },
+        { name: "MongoDB" }
       ]
     },
     {
-      title: "Web, Cloud & Engineering",
+      title: "Machine Learning & AI",
       skills: [
-        { name: "FastAPI & Flask" },
-        { name: "React.js & Express.js" },
-        { name: "REST APIs & Kafka" },
-        { name: "Docker & Containerization" },
-        { name: "Git & GitHub CI/CD" },
+        { name: "Machine Learning" },
+        { name: "Deep Learning" },
+        { name: "CNNs" },
+        { name: "Scikit-learn" },
+        { name: "TensorFlow" },
+        { name: "PyTorch" },
+        { name: "OpenCV" },
+        { name: "Predictive Modeling" },
+        { name: "Statistical Modeling" },
+        { name: "Hyperparameter Tuning" },
+        { name: "LLMs" },
+        { name: "Generative AI" },
+        { name: "LangChain" },
+        { name: "Hugging Face Transformers" },
+        { name: "FAISS" },
+        { name: "RAG" },
+        { name: "Prompt Engineering" },
+        { name: "NLTK" }
+      ]
+    },
+    {
+      title: "Data Analytics",
+      skills: [
+        { name: "Data Cleaning" },
+        { name: "Data Preprocessing" },
+        { name: "ETL" },
+        { name: "Feature Engineering" },
+        { name: "Pandas" },
+        { name: "NumPy" },
+        { name: "Matplotlib" },
+        { name: "Seaborn" },
+        { name: "Tableau" },
+        { name: "Power BI" }
+      ]
+    },
+    {
+      title: "Web, APIs & Tools",
+      skills: [
+        { name: "FastAPI" },
+        { name: "Flask" },
+        { name: "REST APIs" },
+        { name: "Docker" }
+      ]
+    },
+    {
+      title: "Cloud & Practices",
+      skills: [
         { name: "Azure Fundamentals" },
-        { name: "DSA & System Design" }
+        { name: "CI/CD Basics" },
+        { name: "Agile Methodology" },
+        { name: "OOP" },
+        { name: "DSA" },
+        { name: "System Design" }
       ]
     }
   ] as SkillCategory[],

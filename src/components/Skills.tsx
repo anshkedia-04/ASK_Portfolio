@@ -1,5 +1,5 @@
 import React from 'react';
-import { Layers, Code2, Server, Cloud, Cpu } from 'lucide-react';
+import { Database, Cpu, BarChart3, Server, Cloud } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 export const Skills: React.FC = () => {
@@ -8,11 +8,15 @@ export const Skills: React.FC = () => {
   const getCategoryIcon = (index: number) => {
     switch (index) {
       case 0:
-        return <Code2 className="w-5 h-5 text-accent-mint" />;
+        return <Database className="w-5 h-5 text-accent-lavender" />;
       case 1:
-        return <Server className="w-5 h-5 text-accent-lavender" />;
+        return <Cpu className="w-5 h-5 text-accent-mint" />;
       case 2:
-        return <Cloud className="w-5 h-5 text-accent-cyan" />;
+        return <BarChart3 className="w-5 h-5 text-accent-cyan" />;
+      case 3:
+        return <Server className="w-5 h-5 text-accent-mint" />;
+      case 4:
+        return <Cloud className="w-5 h-5 text-accent-lavender" />;
       default:
         return <Cpu className="w-5 h-5 text-ink/70" />;
     }
@@ -39,12 +43,14 @@ export const Skills: React.FC = () => {
           </p>
         </div>
 
-        {/* 4-Column Responsive Skills Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        {/* 5-Category Responsive Skills Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {skills.map((category, idx) => (
             <div
               key={category.title}
-              className="p-6 sm:p-7 rounded-2xl md:rounded-3xl border border-black/[0.08] bg-white/60 hover:bg-white/95 backdrop-blur-sm transition-all duration-300 hover:shadow-lg flex flex-col justify-between group"
+              className={`p-6 sm:p-7 rounded-2xl md:rounded-3xl border border-black/[0.08] bg-white/60 hover:bg-white/95 backdrop-blur-sm transition-all duration-300 hover:shadow-lg flex flex-col justify-between group ${
+                idx === 1 ? 'md:col-span-2 lg:col-span-2' : ''
+              }`}
             >
               <div>
                 <div className="flex items-center justify-between mb-6">
