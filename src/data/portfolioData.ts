@@ -72,6 +72,8 @@ export interface InsightItem {
   isPaper?: boolean;
   pdfUrl?: string;
   badge?: string;
+  authors?: string;
+  institution?: string;
 }
 
 export const portfolioData = {
@@ -91,7 +93,7 @@ export const portfolioData = {
     github: "https://github.com/anshkedia-04",
     linkedin: "https://www.linkedin.com/in/ansh-kedia-249843266/",
     twitter: "https://github.com/anshkedia-04",
-    resumeUrl: "#", // User's resume link
+    resumeUrl: "/Ansh_Kedia_Resume.pdf", // User's real resume PDF
     avatarImage: "/ansh_cutout.png", // Transparent cutout portrait
   },
 
@@ -417,36 +419,42 @@ export const portfolioData = {
   insights: [
     {
       id: "paper-1",
-      date: "2024 – 2025",
-      title: "CourseRAG: Scalable Retrieval-Augmented Generation Architecture for Curricular Synthesis & Assessment",
-      excerpt: "A comprehensive investigation into hierarchical semantic chunking, vector indexing with FAISS, and high-concurrency LLM prompt orchestration deployed for over 2,000 university students.",
+      date: "Research Publication",
+      title: "Real-Time Face Recognition Based Attendance System",
+      authors: "Ansh Kedia, Falak Rana, Aniruddha Choudhary, Anshum Jani (Guided by Dr. Saurabh Shah)",
+      institution: "Parul University, Dept. of Computer Science & Engineering",
+      excerpt: "Introduces FaceMask 360°, a real-time contactless attendance system combining FaceNet deep metric learning (InceptionResNetV1 128-d embeddings) with a Support Vector Machine (SVM) classifier for open-set identification. Achieved 98% accuracy on local benchmark datasets, outperforming custom CNNs (18-20%) and MobileNetV2 (40%) with an interactive Streamlit deployment.",
       category: "Research Paper",
       readTime: "Research Paper",
-      badge: "PDF Coming Soon",
+      badge: "98% Accuracy • FaceNet+SVM",
       isPaper: true,
-      pdfUrl: "#",
-      link: "#"
+      pdfUrl: "/papers/real-time-face-recognition-attendance-system.pdf",
+      link: "/papers/real-time-face-recognition-attendance-system.pdf"
     },
     {
       id: "paper-2",
-      date: "2024 – 2025",
-      title: "Sub-Second Biometric Face Recognition: Embedding Caching & Edge Latency Optimization in FaceNet",
-      excerpt: "Empirical study on pre-computed deep neural facial embeddings, vector cache structures, and cosine distance optimization to minimize cold-start latency in automated attendance verification.",
+      date: "Research Publication",
+      title: "HCI Systems for Gesture Control, Communication and Affective Computing",
+      authors: "Ansh Kedia, Falak Rana, Aniruddha Choudhary, Anshum Jani (Guided by Dr. Saurabh Shah)",
+      institution: "Parul University, Dept. of Computer Science & Engineering",
+      excerpt: "Presents a unified, webcam-first computer vision software stack integrating MediaPipe landmark tracking and compact CNNs across 5 systems: AirTune (volume control, ~50ms latency), VisionMouse (cursor control), Air Writing, ASLNet (American Sign Language alphabet classifier with 95.8% accuracy), and 7-class Facial Emotion Recognition.",
       category: "Research Paper",
       readTime: "Research Paper",
-      badge: "PDF Coming Soon",
+      badge: "5 NUI Systems • 95.8% ASL",
       isPaper: true,
-      pdfUrl: "#",
-      link: "#"
+      pdfUrl: "/papers/hci-systems-gesture-control-affective-computing.pdf",
+      link: "/papers/hci-systems-gesture-control-affective-computing.pdf"
     },
     {
       id: "in-1",
-      date: "JUL 2024",
-      title: "Autonomous Travel Planning with LangChain and Multi-Agent Reasoning",
-      excerpt: "Designing stateful multi-agent workflows capable of spatial constraint solving with Google Maps geocoding and budget balancing.",
-      category: "Agentic AI",
+      date: "Technical Architecture",
+      title: "CourseRAG: Production RAG Architecture Serving 2,000+ Students",
+      authors: "Ansh Kedia",
+      institution: "Production AI Case Study",
+      excerpt: "Engineering deep-dive into CourseRAG's semantic syllabus chunking, vector caching in FAISS, and high-concurrency LLM prompt orchestration that supported 2,000+ students in 48 hours with zero downtime.",
+      category: "RAG & LLM Systems",
       readTime: "6 min read",
-      badge: "Technical Note",
+      badge: "Architecture Deep-Dive",
       isPaper: false,
       link: "#"
     }
