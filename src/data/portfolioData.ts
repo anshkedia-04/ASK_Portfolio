@@ -11,6 +11,8 @@ export interface ProjectItem {
   subtitle: string;
   category: 'Agentic AI' | 'Computer Vision' | 'Generative AI & RAG' | 'Machine Learning';
   description: string;
+  laymanDescription: string;
+  technicalDescription: string;
   longDescription: string;
   metrics: string;
   tags: string[];
@@ -143,6 +145,8 @@ export const portfolioData = {
       subtitle: "NPTEL Course Synthesizer & Autonomous Mock Exam Engine",
       category: "Generative AI & RAG",
       description: "Automated RAG intelligence platform that ingests complete NPTEL course PDF curricula, synthesizes structured chapter-by-chapter breakdowns, and dynamically creates exam-pattern mock tests.",
+      laymanDescription: "An AI study companion built for college students. Instead of spending weeks sifting through hundreds of dense course slides and PDFs, students can upload their materials and instantly get easy chapter summaries along with generated mock exams that simulate the real test pattern. Used and trusted by over 2,000 students in its first 48 hours.",
+      technicalDescription: "High-concurrency Retrieval-Augmented Generation (RAG) architecture. Features automated PDF text extraction, semantic hierarchical chunking, dense vector indexing via FAISS, and LangChain orchestration with LLM prompt templates to synthesize exam-pattern tests and evaluate responses with minimal token latency.",
       longDescription: "CourseRAG was built to resolve cognitive overload for students preparing for NPTEL certifications. By parsing complex technical syllabus PDFs, chunking content semantically, and indexing vector embeddings with FAISS, the system delivers precise summaries and dynamic mock test generation. Within 48 hours of initial deployment, it served over 2,000+ active university students.",
       metrics: "Scaled to 2,000+ active students in 48 hours with 0 downtime",
       tags: ["LangChain", "RAG", "FAISS", "Python", "FastAPI", "Streamlit", "LLMs"],
@@ -158,6 +162,8 @@ export const portfolioData = {
       subtitle: "Biometric Real-Time Face Recognition Attendance System",
       category: "Computer Vision",
       description: "Low-latency facial recognition attendance pipeline leveraging FaceNet embeddings and OpenCV with live webcam feeds, real-time embedding caching, and audit logging.",
+      laymanDescription: "A contactless attendance system that logs students and employees simply by having them look at a standard laptop or office camera. It replaces slow paper sign-in sheets and shared fingerprint scanners with instant, hygienic face recognition that verifies identity in under a second.",
+      technicalDescription: "Deep metric learning computer vision pipeline combining FaceNet (InceptionResNetV1) and an SVM classifier. Generates 128-dimensional facial embedding vectors from live webcam frames, verified via cosine distance similarity and an in-memory vector cache, achieving 98% accuracy and seamless open-set enrollment without model retraining.",
       longDescription: "Developed to replace manual biometric scanners with non-intrusive vision verification. Uses FaceNet deep neural networks to extract 128-d face embeddings and matches against indexed staff/student vectors in real time with over 99% accuracy. Includes startup embedding caching to accelerate frame-to-prediction latency.",
       metrics: ">99% biometric recognition accuracy with sub-second latency",
       tags: ["OpenCV", "FaceNet", "PyTorch", "Python", "Streamlit", "Embedding Caching"],
@@ -173,6 +179,8 @@ export const portfolioData = {
       subtitle: "Agentic Multi-Step Smart Travel Planner",
       category: "Agentic AI",
       description: "Autonomous travel orchestration agent combining OpenAI GPT, LangChain, and Google Maps API to formulate hyper-personalized multi-day itineraries and real-time route plans.",
+      laymanDescription: "An autonomous travel concierge that plans your entire vacation in seconds. Simply input your destination, dates, budget, and travel style, and it creates a personalized day-by-day travel plan complete with real transit times, schedules, and recommended spots shown on an interactive map.",
+      technicalDescription: "Autonomous multi-agent system utilizing OpenAI GPT function calling, LangChain agents, and FAISS semantic vector retrieval. Interacts with Google Maps Geocoding & Directions APIs to solve spatial proximity constraints, balance budgets, and output an interactive Streamlit itinerary map.",
       longDescription: "VoyageAI eliminates the hassle of vacation logistics. Users input their preferences, constraints, and budget; the agentic workflow performs semantic searches using FAISS, queries Google Maps for geographic proximity and transit times, and outputs an interactive map-integrated day-by-day itinerary.",
       metrics: "Synthesizes multi-day personalized itineraries in under 10 seconds",
       tags: ["LangChain", "OpenAI GPT", "FAISS", "Google Maps API", "Python", "Streamlit"],
@@ -188,6 +196,8 @@ export const portfolioData = {
       subtitle: "Predictive Real Estate Valuation & Feature Engineering",
       category: "Machine Learning",
       description: "End-to-end predictive machine learning model engineered during Celebal Technologies internship to forecast house prices across diverse Bengaluru micro-markets.",
+      laymanDescription: "An intelligent property value estimator for Bengaluru real estate. By analyzing factors like locality, square footage, bedroom count, and bathroom count, it accurately predicts fair market prices, helping prospective home buyers and realtors spot good deals and avoid overpriced listings.",
+      technicalDescription: "End-to-end predictive machine learning pipeline constructed with Scikit-learn and Pandas. Incorporates location dimensionality reduction, price-per-square-foot outlier filtering, categorical one-hot encoding, and hyperparameter-tuned regression algorithms served through a real-time Flask API.",
       longDescription: "Built the foundational ML layer to predict residential property pricing across Bengaluru. Handled extensive data cleaning, dimensionality reduction, and spatial feature engineering (location clustering and price-per-square-foot outlier removal) using Scikit-learn and Pandas.",
       metrics: "Significantly enhanced prediction R² score via outlier treatment",
       tags: ["Scikit-learn", "Python", "Pandas", "NumPy", "Matplotlib", "Regression"],

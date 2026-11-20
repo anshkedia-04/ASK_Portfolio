@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowUpRight, Github, ExternalLink } from 'lucide-react';
+import { ArrowUpRight, Github, ExternalLink, Sparkles, Cpu } from 'lucide-react';
 import { portfolioData, ProjectItem } from '../data/portfolioData';
 import { ProjectModal } from './ProjectModal';
 
@@ -12,7 +12,7 @@ export const Projects: React.FC = () => {
     <section id="works" className="py-24 md:py-32 border-t border-black/[0.06] relative">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         
-        {/* Section Header (No filters) */}
+        {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div>
             <div className="flex items-center gap-3 mb-3">
@@ -25,7 +25,7 @@ export const Projects: React.FC = () => {
             </h2>
           </div>
           <p className="max-w-md text-xs sm:text-sm text-ink/60 font-mono">
-            Production AI systems, computer vision pipelines, and intelligent multi-agent architectures built for scale.
+            Every project detailed in two perspectives: plain English for non-technical teams, and architecture specifics for engineers.
           </p>
         </div>
 
@@ -64,7 +64,7 @@ export const Projects: React.FC = () => {
                       {project.metrics}
                     </span>
                     <span className="text-[10px] font-mono uppercase tracking-wider text-ink/60">
-                      Explore Case ↗
+                      Case Study ↗
                     </span>
                   </div>
                 </div>
@@ -89,15 +89,36 @@ export const Projects: React.FC = () => {
                       <button
                         onClick={() => setActiveModalProject(project)}
                         className="p-2 rounded-xl border border-black/[0.08] hover:bg-black hover:text-white transition-all text-ink/70"
-                        title="View Project Details"
+                        title="View Full Case Study"
                       >
                         <ArrowUpRight className="w-4 h-4" />
                       </button>
                     </div>
 
-                    <p className="text-sm text-ink/75 leading-relaxed mt-4 line-clamp-2">
-                      {project.description}
-                    </p>
+                    {/* DUAL DESCRIPTION SECTIONS */}
+                    <div className="mt-5 space-y-3">
+                      {/* Section 1: In Layman's Terms (Non-Tech) */}
+                      <div className="p-3.5 rounded-xl bg-black/[0.025] border border-black/[0.05]">
+                        <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase tracking-wider text-ink/60 mb-1.5 font-bold">
+                          <Sparkles className="w-3.5 h-3.5 text-accent-mint flex-shrink-0" />
+                          <span>1. What It Does (Plain English)</span>
+                        </div>
+                        <p className="text-xs sm:text-sm text-ink/80 leading-relaxed">
+                          {project.laymanDescription}
+                        </p>
+                      </div>
+
+                      {/* Section 2: Technical Architecture */}
+                      <div className="p-3.5 rounded-xl bg-white/80 border border-black/[0.06]">
+                        <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase tracking-wider text-ink/60 mb-1.5 font-bold">
+                          <Cpu className="w-3.5 h-3.5 text-accent-lavender flex-shrink-0" />
+                          <span>2. Technical Architecture & Stack</span>
+                        </div>
+                        <p className="text-xs sm:text-sm text-ink/75 leading-relaxed font-mono">
+                          {project.technicalDescription}
+                        </p>
+                      </div>
+                    </div>
                   </div>
 
                   {/* Footer: Tags & External Links */}

@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { X, ExternalLink, Github, CheckCircle2 } from 'lucide-react';
+import { X, ExternalLink, Github, CheckCircle2, Sparkles, Cpu } from 'lucide-react';
 import { ProjectItem } from '../data/portfolioData';
 
 interface ProjectModalProps {
@@ -76,9 +76,33 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
             </p>
           </div>
 
-          {/* In-Depth Description */}
-          <div className="space-y-4 text-sm sm:text-base text-ink/80 leading-relaxed">
-            <p>{project.longDescription || project.description}</p>
+          {/* DUAL SECTIONS: 1. Layman's Terms & 2. Technical Architecture */}
+          <div className="space-y-4">
+            {/* Section 1: Layman's Terms */}
+            <div className="p-5 rounded-2xl bg-white border border-black/[0.08] shadow-sm">
+              <div className="flex items-center gap-2 mb-2">
+                <span className="px-2 py-0.5 rounded text-[10px] font-mono uppercase tracking-wider bg-accent-mint/20 text-ink font-semibold">
+                  Section 1 • Plain English Overview
+                </span>
+                <span className="text-xs text-ink/40 font-mono">(Understood by anyone)</span>
+              </div>
+              <p className="text-sm text-ink/80 leading-relaxed">
+                {project.laymanDescription}
+              </p>
+            </div>
+
+            {/* Section 2: Technical Architecture */}
+            <div className="p-5 rounded-2xl bg-white/70 border border-black/[0.08] shadow-sm">
+              <div className="flex items-center gap-2 mb-2">
+                <span className="px-2 py-0.5 rounded text-[10px] font-mono uppercase tracking-wider bg-accent-lavender/25 text-ink font-semibold">
+                  Section 2 • Technical Architecture
+                </span>
+                <span className="text-xs text-ink/40 font-mono">(For Engineers & Architects)</span>
+              </div>
+              <p className="text-sm text-ink/80 leading-relaxed font-mono">
+                {project.technicalDescription}
+              </p>
+            </div>
           </div>
 
           {/* Key Deliverables */}
