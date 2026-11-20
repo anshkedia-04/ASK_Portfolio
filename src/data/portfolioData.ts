@@ -69,6 +69,9 @@ export interface InsightItem {
   category: string;
   readTime: string;
   link?: string;
+  isPaper?: boolean;
+  pdfUrl?: string;
+  badge?: string;
 }
 
 export const portfolioData = {
@@ -410,33 +413,41 @@ export const portfolioData = {
     }
   ] as ProcessStep[],
 
-  // Insights & Technical Writing (Matching "INSIGHTS")
+  // Insights & Technical Writing (Research Papers & Articles)
   insights: [
     {
+      id: "paper-1",
+      date: "2024 – 2025",
+      title: "CourseRAG: Scalable Retrieval-Augmented Generation Architecture for Curricular Synthesis & Assessment",
+      excerpt: "A comprehensive investigation into hierarchical semantic chunking, vector indexing with FAISS, and high-concurrency LLM prompt orchestration deployed for over 2,000 university students.",
+      category: "Research Paper",
+      readTime: "Research Paper",
+      badge: "PDF Coming Soon",
+      isPaper: true,
+      pdfUrl: "#",
+      link: "#"
+    },
+    {
+      id: "paper-2",
+      date: "2024 – 2025",
+      title: "Sub-Second Biometric Face Recognition: Embedding Caching & Edge Latency Optimization in FaceNet",
+      excerpt: "Empirical study on pre-computed deep neural facial embeddings, vector cache structures, and cosine distance optimization to minimize cold-start latency in automated attendance verification.",
+      category: "Research Paper",
+      readTime: "Research Paper",
+      badge: "PDF Coming Soon",
+      isPaper: true,
+      pdfUrl: "#",
+      link: "#"
+    },
+    {
       id: "in-1",
-      date: "NOV 2024",
-      title: "Scaling RAG Pipelines to 2,000+ Students with Zero Downtime",
-      excerpt: "Architectural lessons learned from deploying CourseRAG: chunking strategies, vector database caching, and managing LLM token quotas under sudden spikes.",
-      category: "Generative AI Systems",
-      readTime: "6 min read",
-      link: "#"
-    },
-    {
-      id: "in-2",
-      date: "SEP 2024",
-      title: "Sub-Second Biometrics: Embedding Caching in FaceNet Pipelines",
-      excerpt: "How pre-computed 128-dimensional vector caches and cosine distance thresholds reduce face recognition startup time by 80%.",
-      category: "Computer Vision & Edge",
-      readTime: "5 min read",
-      link: "#"
-    },
-    {
-      id: "in-3",
       date: "JUL 2024",
       title: "Autonomous Travel Planning with LangChain and Multi-Agent Reasoning",
       excerpt: "Designing stateful multi-agent workflows capable of spatial constraint solving with Google Maps geocoding and budget balancing.",
       category: "Agentic AI",
-      readTime: "7 min read",
+      readTime: "6 min read",
+      badge: "Technical Note",
+      isPaper: false,
       link: "#"
     }
   ] as InsightItem[]

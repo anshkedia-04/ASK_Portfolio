@@ -1,25 +1,18 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowUpRight, Github, ExternalLink, Sparkles } from 'lucide-react';
+import { ArrowUpRight, Github, ExternalLink } from 'lucide-react';
 import { portfolioData, ProjectItem } from '../data/portfolioData';
 import { ProjectModal } from './ProjectModal';
 
 export const Projects: React.FC = () => {
   const { projects } = portfolioData;
-  const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [activeModalProject, setActiveModalProject] = useState<ProjectItem | null>(null);
-
-  const categories = ['All', 'Generative AI & RAG', 'Computer Vision', 'Agentic AI', 'Machine Learning'];
-
-  const filteredProjects = selectedCategory === 'All'
-    ? projects
-    : projects.filter((p) => p.category === selectedCategory);
 
   return (
     <section id="works" className="py-24 md:py-32 border-t border-black/[0.06] relative">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         
-        {/* Section Header */}
+        {/* Section Header (No filters) */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div>
             <div className="flex items-center gap-3 mb-3">
@@ -31,29 +24,15 @@ export const Projects: React.FC = () => {
               Selected Projects.
             </h2>
           </div>
-
-          {/* Filter Pills */}
-          <div className="flex flex-wrap items-center gap-2">
-            {categories.map((category) => (
-              <button
-                key={category}
-                onClick={() => setSelectedCategory(category)}
-                className={`px-4 py-2 rounded-xl text-xs font-medium tracking-wider uppercase transition-all duration-200 ${
-                  selectedCategory === category
-                    ? 'bg-ink text-white shadow-sm'
-                    : 'bg-white/60 hover:bg-white text-ink/70 border border-black/[0.08]'
-                }`}
-              >
-                {category}
-              </button>
-            ))}
-          </div>
+          <p className="max-w-md text-xs sm:text-sm text-ink/60 font-mono">
+            Production AI systems, computer vision pipelines, and intelligent multi-agent architectures built for scale.
+          </p>
         </div>
 
         {/* Projects Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
           <AnimatePresence mode="popLayout">
-            {filteredProjects.map((project, index) => (
+            {projects.map((project, index) => (
               <motion.div
                 key={project.id}
                 layout
