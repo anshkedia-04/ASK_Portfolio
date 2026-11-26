@@ -151,7 +151,8 @@ export const portfolioData = {
       metrics: "Scaled to 2,000+ active students in 48 hours with 0 downtime",
       tags: ["LangChain", "RAG", "FAISS", "Python", "FastAPI", "Streamlit", "LLMs"],
       image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
-      demoUrl: "https://nptel-iot-prep.streamlit.app/",
+      demoUrl: "https://nptelbot.streamlit.app/",
+      githubUrl: "https://github.com/anshkedia-04/nptelbot",
       featured: true,
       deliverables: ["Automated PDF Vector Ingestion", "Semantic Topic Chunking", "Exam-Pattern Test Synthesizer", "Instant Feedback Engine"]
     },
@@ -167,6 +168,7 @@ export const portfolioData = {
       metrics: ">99% biometric recognition accuracy with sub-second latency",
       tags: ["OpenCV", "FaceNet", "PyTorch", "Python", "Streamlit", "Embedding Caching"],
       image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=80",
+      demoUrl: "https://facemask360.streamlit.app/",
       githubUrl: "https://github.com/anshkedia-04/Face_Mask_360",
       featured: true,
       deliverables: ["Live Webcam Stream Ingestion", "FaceNet Embedding Extractor", "Embedding Vector Cache", "Automated Attendance Logs"]
@@ -183,6 +185,7 @@ export const portfolioData = {
       metrics: "Synthesizes multi-day personalized itineraries in under 10 seconds",
       tags: ["LangChain", "OpenAI GPT", "FAISS", "Google Maps API", "Python", "Streamlit"],
       image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+      demoUrl: "https://voyageaiai.streamlit.app/",
       githubUrl: "https://github.com/anshkedia-04/VoyageAI-Smart-Travel-Assistant",
       featured: true,
       deliverables: ["Autonomous Multi-Step Agent", "Semantic Travel Retrieval", "Google Maps Geocoding", "Interactive Map Visualization"]
@@ -199,6 +202,7 @@ export const portfolioData = {
       metrics: "Significantly enhanced prediction R² score via outlier treatment",
       tags: ["Scikit-learn", "Python", "Pandas", "NumPy", "Matplotlib", "Regression"],
       image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80",
+      demoUrl: "https://brickwise.streamlit.app/",
       githubUrl: "https://github.com/anshkedia-04/BrickWise-Bengaluru-House-Price-Prediction",
       featured: false,
       deliverables: ["Spatial Feature Engineering", "Outlier Removal Pipeline", "Scikit-Learn Regression Tuning", "Evaluation Analytics"]
