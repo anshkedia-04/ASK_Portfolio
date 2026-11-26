@@ -86,10 +86,12 @@ export const Hero: React.FC = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.2 }}
-              className="pl-6 sm:pl-12 md:pl-20 mb-12 max-w-xl"
+              className="pl-6 sm:pl-12 md:pl-20 mb-12 max-w-2xl space-y-2.5"
             >
-              <p className="text-base sm:text-lg md:text-xl font-normal text-ink/80 leading-relaxed">
-                <span className="font-semibold text-ink">{personal.role.split('&')[0]}.</span>{' '}
+              <p className="text-sm sm:text-base md:text-lg font-semibold text-ink tracking-tight">
+                {personal.role}
+              </p>
+              <p className="text-base sm:text-lg md:text-xl font-normal text-ink/80 leading-relaxed max-w-xl">
                 {personal.headlineTagline}
               </p>
             </motion.div>

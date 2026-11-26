@@ -84,8 +84,8 @@ export const portfolioData = {
     name: "Ansh Kedia",
     firstName: "Ansh",
     lastName: "Kedia",
-    role: "Machine Learning Engineer & Full Stack AI Developer",
-    headlineTagline: "Architecting autonomous agentic systems, RAG pipelines, and high-performance neural vision architectures.",
+    role: "Machine Learning Engineer | Generative AI | Computer Vision | Python",
+    headlineTagline: "Building practical AI systems, intelligent automation workflows and computer vision applications that solve real-world problems.",
     sidebarBadge: "CODE. CREATE. INNOVATE.",
     copyrightYear: "© 2026",
     location: "Vadodara, Gujarat, India (Open to Global Remote)",
@@ -126,7 +126,7 @@ export const portfolioData = {
     sectionHeading: "ABOUT ME",
     title: "Bridging mathematical rigor with production-grade AI infrastructure.",
     paragraphs: [
-      "I am a Machine Learning Engineer and Full Stack AI Developer specializing in building scalable Agentic AI workflows, high-precision Computer Vision systems, and Retrieval-Augmented Generation (RAG) pipelines.",
+      "I am a Machine Learning Engineer specializing in Generative AI, Computer Vision, and Python—building practical AI systems, intelligent automation workflows, and Retrieval-Augmented Generation (RAG) pipelines.",
       "From deploying CourseRAG—which autonomously parsed NPTEL coursework for over 2,000 students in 48 hours—to architecting FaceNet attendance engines with sub-second embedding retrieval, I focus on building AI products that solve tangible, real-world problems. Currently advancing through enterprise GenAI architectures and SAP ABAP Cloud at Capgemini, I bridge the gap between foundation models and resilient enterprise backends."
     ],
     highlights: [
