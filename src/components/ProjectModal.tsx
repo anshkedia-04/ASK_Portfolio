@@ -40,7 +40,12 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
         
         {/* Top Header Bar */}
         <div className="flex items-center justify-between px-6 py-4 border-b border-black/[0.08] bg-white/70">
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2.5 flex-wrap">
+            {project.isMinor && (
+              <span className="text-[11px] font-mono uppercase tracking-widest text-ink/70 bg-black/[0.08] px-2.5 py-1 rounded-md font-semibold">
+                Minor Project
+              </span>
+            )}
             <span className="text-[11px] font-mono uppercase tracking-widest text-ink/50 bg-black/[0.05] px-2.5 py-1 rounded-md">
               {project.category}
             </span>

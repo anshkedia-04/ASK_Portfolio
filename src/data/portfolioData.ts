@@ -9,7 +9,7 @@ export interface ProjectItem {
   id: string;
   title: string;
   subtitle: string;
-  category: 'Agentic AI' | 'Computer Vision' | 'Generative AI & RAG' | 'Machine Learning';
+  category: 'Agentic AI' | 'Computer Vision' | 'Generative AI & RAG' | 'Machine Learning' | 'Full-Stack & AI';
   description: string;
   laymanDescription: string;
   technicalDescription: string;
@@ -20,6 +20,7 @@ export interface ProjectItem {
   demoUrl?: string;
   githubUrl?: string;
   featured: boolean;
+  isMinor?: boolean;
   deliverables?: string[];
 }
 
@@ -218,10 +219,11 @@ export const portfolioData = {
       longDescription: "AirTune replaces physical volume knobs and keyboard shortcuts with an intuitive, touchless audio interface powered solely by a standard webcam. Designed for hands-busy environments, accessibility, and remote media control, it uses MediaPipe hand landmark tracking and OpenCV to translate mid-air finger spacing into smooth, responsive system volume changes.",
       metrics: "~50ms real-time gesture response latency",
       tags: ["OpenCV", "MediaPipe", "Python", "Computer Vision", "Streamlit", "HCI"],
-      image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1200&q=80",
+      image: "/projects/airtune.png",
       demoUrl: "https://airtune.streamlit.app/",
       githubUrl: "https://github.com/anshkedia-04/AirTune",
-      featured: true,
+      featured: false,
+      isMinor: true,
       deliverables: ["21-Point Hand Landmark Tracking", "Pinch-Distance Volume Mapping", "Jitter Smoothing Filter", "Real-Time Streamlit Interface"]
     },
     {
@@ -238,8 +240,31 @@ export const portfolioData = {
       image: "/projects/gesturemouse.png",
       demoUrl: "https://gesturemousecontrol.streamlit.app/",
       githubUrl: "https://github.com/anshkedia-04/Gesture_Mouse_Control",
-      featured: true,
+      featured: false,
+      isMinor: true,
       deliverables: ["Active Frame Cursor Mapping", "Gesture-to-Click Detection", "Motion Stabilization Smoothing", "Interactive Streamlit Demo"]
+    },
+    {
+      id: "project-7",
+      title: "Nuvora",
+      subtitle: "Collaborative Document Editor — Create. Collaborate. Get Work Done.",
+      category: "Full-Stack & AI",
+      description: "Built a full-stack collaborative document workspace featuring a TipTap rich-text editor with debounced auto-save, multi-format import/export (.docx, .pdf, .md, .html, .txt), role-based document sharing (Owner/Editor/Viewer), recoverable Trash, and a Groq-powered AI Writing Assistant with grounded Document Q&A.",
+      laymanDescription: "A full-stack collaborative document workspace designed to create, collaborate, and get work done. Write with a rich-text editor featuring debounced auto-save, import or export across .docx, .pdf, .md, .html, and .txt formats, share documents with Owner/Editor/Viewer roles, recover files from Trash, and use a Groq-powered AI Writing Assistant with grounded Document Q&A.",
+      technicalDescription: "Full-stack React, TypeScript, Vite, Tailwind CSS, Zustand, and TipTap application backed by Node.js, Express, and MongoDB Atlas. Implements JWT authentication, role-based access control (Owner/Editor/Viewer), optimistic version conflict detection, multi-format parsing/export (.docx, .pdf, Markdown, HTML, JSON, CSV), and inline/sidebar AI writing tools plus grounded Document Q&A via the Groq API.",
+      longDescription: "Built a full-stack collaborative document workspace featuring a TipTap rich-text editor with debounced auto-save, multi-format import/export (.docx, .pdf, .md, .html, .txt), role-based document sharing (Owner/Editor/Viewer), recoverable Trash, and a Groq-powered AI Writing Assistant with grounded Document Q&A.",
+      metrics: "Groq AI Assistant • RBAC • Multi-Format I/O",
+      tags: ["React", "TypeScript", "Vite", "Tailwind CSS", "Zustand", "TipTap", "Node.js", "Express", "MongoDB Atlas", "Groq API"],
+      image: "/projects/nuvora.png",
+      demoUrl: "https://nuvora-ruby.vercel.app",
+      githubUrl: "https://github.com/anshkedia-04/Nuvora",
+      featured: true,
+      deliverables: [
+        "Role-based access control & JWT authentication backed by MongoDB Atlas",
+        "Multi-format file parsing & export (.docx, .pdf, Markdown, HTML, JSON, CSV)",
+        "Inline & sidebar AI writing tools + document-grounded chat powered by Groq",
+        "Optimistic version conflict detection and responsive bento-style dashboard UI"
+      ]
     }
   ] as ProjectItem[],
 
